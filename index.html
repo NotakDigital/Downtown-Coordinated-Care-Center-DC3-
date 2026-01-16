@@ -1,0 +1,1147 @@
+<!DOCTYPE html>
+<html class="light" lang="en">
+<head>
+    <meta charset="utf-8"/>
+    <meta content="width=device-width, initial-scale=1.0" name="viewport"/>
+    <title>DC3 Clinic | Premium Coordinated Care in Downtown LA</title>
+    
+    <!-- SEO Meta Tags -->
+    <meta name="description" content="Downtown Coordinated Care Center - Premium healthcare with team-based coordination, HIPAA compliance, and patient-first philosophy in Los Angeles.">
+    <meta name="keywords" content="medical clinic, healthcare, Los Angeles, coordinated care, specialists, HIPAA compliant">
+    <meta name="author" content="DC3 Clinic">
+    
+    <!-- Favicon -->
+    <link rel="icon" href="data:image/svg+xml,<svg xmlns=%22http://www.w3.org/2000/svg%22 viewBox=%220 0 100 100%22><text y=%22.9em%22 font-size=%2290%22>🏥</text></svg>">
+    
+    <!-- Tailwind CSS -->
+    <script src="https://cdn.tailwindcss.com?plugins=forms,typography,aspect-ratio,line-clamp,container-queries"></script>
+    
+    <!-- Google Fonts -->
+    <link href="https://fonts.googleapis.com/css2?family=Manrope:wght@200;300;400;500;600;700;800&display=swap" rel="stylesheet"/>
+    
+    <!-- Material Symbols -->
+    <link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&display=swap" rel="stylesheet"/>
+    
+    <script id="tailwind-config">
+        tailwind.config = {
+            darkMode: "class",
+            theme: {
+                extend: {
+                    colors: {
+                        "primary": "#1152d4",
+                        "primary-dark": "#0b3d9c",
+                        "accent-teal": "#14b8a6",
+                        "accent-teal-dark": "#0d9488",
+                        "background-light": "#f6f6f8",
+                        "background-dark": "#101622",
+                        "premium-gold": "#d4af37",
+                        "premium-gold-dark": "#b8941f",
+                    },
+                    fontFamily: {
+                        "display": ["Manrope", "sans-serif"],
+                        "elegant": ["Georgia", "Times New Roman", "serif"]
+                    },
+                    borderRadius: {
+                        "DEFAULT": "0.5rem",
+                        "lg": "1rem",
+                        "xl": "1.5rem",
+                        "2xl": "2rem",
+                        "full": "9999px"
+                    },
+                    animation: {
+                        'float': 'float 6s ease-in-out infinite',
+                        'pulse-glow': 'pulse-glow 2s ease-in-out infinite',
+                        'slide-up': 'slide-up 0.5s ease-out',
+                        'fade-in': 'fade-in 0.8s ease-out',
+                    },
+                    keyframes: {
+                        'float': {
+                            '0%, 100%': { transform: 'translateY(0)' },
+                            '50%': { transform: 'translateY(-20px)' },
+                        },
+                        'pulse-glow': {
+                            '0%, 100%': { opacity: 1 },
+                            '50%': { opacity: 0.7 },
+                        },
+                        'slide-up': {
+                            '0%': { transform: 'translateY(20px)', opacity: 0 },
+                            '100%': { transform: 'translateY(0)', opacity: 1 },
+                        },
+                        'fade-in': {
+                            '0%': { opacity: 0 },
+                            '100%': { opacity: 1 },
+                        }
+                    },
+                    boxShadow: {
+                        'premium': '0 20px 60px rgba(17, 82, 212, 0.15)',
+                        'premium-dark': '0 20px 60px rgba(17, 82, 212, 0.3)',
+                        'inner-glow': 'inset 0 2px 10px rgba(255, 255, 255, 0.1)',
+                    },
+                    backdropBlur: {
+                        'xs': '2px',
+                    }
+                },
+            },
+        }
+    </script>
+    
+    <style>
+        .material-symbols-outlined {
+            font-variation-settings: 'FILL' 0, 'wght' 400, 'GRAD' 0, 'opsz' 24;
+        }
+        
+        /* Custom Scrollbar */
+        ::-webkit-scrollbar {
+            width: 10px;
+        }
+        
+        ::-webkit-scrollbar-track {
+            background: #f1f1f1;
+        }
+        
+        ::-webkit-scrollbar-thumb {
+            background: linear-gradient(180deg, #1152d4, #14b8a6);
+            border-radius: 10px;
+        }
+        
+        .dark ::-webkit-scrollbar-track {
+            background: #1a202c;
+        }
+        
+        .dark ::-webkit-scrollbar-thumb {
+            background: linear-gradient(180deg, #0b3d9c, #0d9488);
+        }
+        
+        /* Smooth Transitions */
+        * {
+            transition: background-color 0.3s ease, border-color 0.3s ease;
+        }
+        
+        /* Premium Card Hover Effects */
+        .premium-card {
+            transition: all 0.4s cubic-bezier(0.175, 0.885, 0.32, 1.275);
+        }
+        
+        .premium-card:hover {
+            transform: translateY(-10px);
+            box-shadow: 0 30px 80px rgba(17, 82, 212, 0.2);
+        }
+        
+        .dark .premium-card:hover {
+            box-shadow: 0 30px 80px rgba(17, 82, 212, 0.4);
+        }
+        
+        /* Gradient Text */
+        .gradient-text {
+            background: linear-gradient(135deg, #1152d4 0%, #14b8a6 100%);
+            -webkit-background-clip: text;
+            -webkit-text-fill-color: transparent;
+            background-clip: text;
+        }
+        
+        /* Glass Effect */
+        .glass-effect {
+            background: rgba(255, 255, 255, 0.05);
+            backdrop-filter: blur(10px);
+            border: 1px solid rgba(255, 255, 255, 0.1);
+        }
+        
+        .dark .glass-effect {
+            background: rgba(16, 22, 34, 0.7);
+        }
+        
+        /* Premium Button */
+        .premium-btn {
+            background: linear-gradient(135deg, #1152d4 0%, #14b8a6 100%);
+            position: relative;
+            overflow: hidden;
+            transition: all 0.3s ease;
+        }
+        
+        .premium-btn::before {
+            content: '';
+            position: absolute;
+            top: 0;
+            left: -100%;
+            width: 100%;
+            height: 100%;
+            background: linear-gradient(90deg, transparent, rgba(255, 255, 255, 0.2), transparent);
+            transition: left 0.7s ease;
+        }
+        
+        .premium-btn:hover::before {
+            left: 100%;
+        }
+        
+        .premium-btn:hover {
+            transform: translateY(-3px);
+            box-shadow: 0 10px 30px rgba(17, 82, 212, 0.3);
+        }
+    </style>
+</head>
+<body class="bg-background-light dark:bg-background-dark font-display text-[#111318] dark:text-white overflow-x-hidden">
+    <!-- Call Floating Button -->
+    <div class="fixed bottom-6 right-6 z-50">
+        <button id="callNowBtn" class="w-14 h-14 rounded-full bg-gradient-to-br from-green-500 to-emerald-600 flex items-center justify-center shadow-2xl hover:shadow-3xl transition-all hover:scale-110 animate-pulse-glow">
+            <span class="material-symbols-outlined text-white">call</span>
+        </button>
+    </div>
+
+    <!-- Main Navigation -->
+    <header class="sticky top-0 z-40 bg-white/95 dark:bg-background-dark/95 backdrop-blur-md border-b border-gray-200 dark:border-gray-800 transition-all duration-300">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="flex justify-between items-center h-20">
+                <!-- Logo -->
+                <div class="flex items-center gap-3">
+                    <div class="relative">
+                        <div class="w-12 h-12 rounded-xl bg-gradient-to-br from-primary to-accent-teal flex items-center justify-center shadow-lg">
+                            <span class="material-symbols-outlined text-white text-2xl">health_and_safety</span>
+                        </div>
+                        <div class="absolute -top-1 -right-1 w-5 h-5 bg-premium-gold rounded-full flex items-center justify-center">
+                            <div class="w-3 h-3 bg-white rounded-full"></div>
+                        </div>
+                    </div>
+                    <div>
+                        <h2 class="text-2xl font-black tracking-tighter text-primary dark:text-white">DC3 Clinic</h2>
+                        <p class="text-xs text-gray-500 dark:text-gray-400 font-medium tracking-wider">DOWNTOWN COORDINATED CARE</p>
+                    </div>
+                </div>
+
+                <!-- Desktop Navigation -->
+                <nav class="hidden lg:flex items-center gap-8">
+                    <a href="#home" class="text-sm font-semibold hover:text-primary transition-colors relative group">
+                        Home
+                        <span class="absolute -bottom-1 left-0 w-0 h-0.5 bg-primary group-hover:w-full transition-all duration-300"></span>
+                    </a>
+                    <a href="#services" class="text-sm font-semibold hover:text-primary transition-colors relative group">
+                        Services
+                        <span class="absolute -bottom-1 left-0 w-0 h-0.5 bg-primary group-hover:w-full transition-all duration-300"></span>
+                    </a>
+                    <a href="#team" class="text-sm font-semibold hover:text-primary transition-colors relative group">
+                        Team
+                        <span class="absolute -bottom-1 left-0 w-0 h-0.5 bg-primary group-hover:w-full transition-all duration-300"></span>
+                    </a>
+                    <a href="#experience" class="text-sm font-semibold hover:text-primary transition-colors relative group">
+                        Experience
+                        <span class="absolute -bottom-1 left-0 w-0 h-0.5 bg-primary group-hover:w-full transition-all duration-300"></span>
+                    </a>
+                    <a href="#contact" class="text-sm font-semibold hover:text-primary transition-colors relative group">
+                        Contact
+                        <span class="absolute -bottom-1 left-0 w-0 h-0.5 bg-primary group-hover:w-full transition-all duration-300"></span>
+                    </a>
+                </nav>
+
+                <!-- Call to Action -->
+                <div class="flex items-center gap-4">
+                    <button id="emergencyBtn" class="hidden sm:flex items-center gap-2 px-4 py-2.5 bg-red-500 text-white text-sm font-bold rounded-lg hover:bg-red-600 transition-all shadow-lg shadow-red-500/20">
+                        <span class="material-symbols-outlined text-base">emergency</span>
+                        Emergency
+                    </button>
+                    <button id="headerCallBtn" class="flex items-center gap-2 px-6 py-2.5 premium-btn text-white text-sm font-bold rounded-lg shadow-lg">
+                        <span class="material-symbols-outlined text-base">call</span>
+                        Call Now
+                    </button>
+                    
+                    <!-- Mobile Menu Button -->
+                    <button id="mobileMenuBtn" class="lg:hidden w-10 h-10 rounded-lg border border-gray-200 dark:border-gray-800 flex items-center justify-center">
+                        <span class="material-symbols-outlined">menu</span>
+                    </button>
+                </div>
+            </div>
+        </div>
+
+        <!-- Mobile Navigation -->
+        <div id="mobileMenu" class="lg:hidden fixed inset-0 bg-white dark:bg-background-dark z-50 hidden transition-all duration-300">
+            <div class="flex flex-col h-full">
+                <div class="flex justify-between items-center p-6 border-b border-gray-200 dark:border-gray-800">
+                    <div class="flex items-center gap-3">
+                        <div class="w-10 h-10 rounded-lg bg-gradient-to-br from-primary to-accent-teal flex items-center justify-center">
+                            <span class="material-symbols-outlined text-white">health_and_safety</span>
+                        </div>
+                        <h2 class="text-xl font-bold">DC3 Clinic</h2>
+                    </div>
+                    <button id="closeMobileMenu" class="w-10 h-10 rounded-lg border border-gray-200 dark:border-gray-800 flex items-center justify-center">
+                        <span class="material-symbols-outlined">close</span>
+                    </button>
+                </div>
+                
+                <nav class="flex-1 p-6 space-y-6">
+                    <a href="#home" class="flex items-center gap-4 text-lg font-semibold hover:text-primary transition-colors">
+                        <span class="material-symbols-outlined">home</span>
+                        Home
+                    </a>
+                    <a href="#services" class="flex items-center gap-4 text-lg font-semibold hover:text-primary transition-colors">
+                        <span class="material-symbols-outlined">medical_services</span>
+                        Services
+                    </a>
+                    <a href="#team" class="flex items-center gap-4 text-lg font-semibold hover:text-primary transition-colors">
+                        <span class="material-symbols-outlined">groups</span>
+                        Our Team
+                    </a>
+                    <a href="#experience" class="flex items-center gap-4 text-lg font-semibold hover:text-primary transition-colors">
+                        <span class="material-symbols-outlined">star</span>
+                        Experience
+                    </a>
+                    <a href="#contact" class="flex items-center gap-4 text-lg font-semibold hover:text-primary transition-colors">
+                        <span class="material-symbols-outlined">contact_page</span>
+                        Contact
+                    </a>
+                </nav>
+                
+                <div class="p-6 border-t border-gray-200 dark:border-gray-800 space-y-4">
+                    <button id="mobileEmergencyBtn" class="w-full flex items-center justify-center gap-2 px-4 py-3 bg-red-500 text-white font-bold rounded-lg hover:bg-red-600 transition-all">
+                        <span class="material-symbols-outlined">emergency</span>
+                        Emergency Assistance
+                    </button>
+                    <button id="mobileCallBtn" class="w-full flex items-center justify-center gap-2 px-4 py-3 premium-btn text-white font-bold rounded-lg shadow-lg">
+                        <span class="material-symbols-outlined">call</span>
+                        Call Clinic Now
+                    </button>
+                </div>
+            </div>
+        </div>
+    </header>
+
+    <main>
+        <!-- Hero Section -->
+        <section id="home" class="relative overflow-hidden pt-20 pb-32">
+            <!-- Background Image -->
+            <div class="absolute inset-0 bg-cover bg-center" style="background-image: url('https://images.unsplash.com/photo-1519494026892-80bbd2d6fd0d?ixlib=rb-4.0.3&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D&auto=format&fit=crop&w=1950&q=80')">
+                <div class="absolute inset-0 bg-gradient-to-r from-white/90 via-white/80 to-white/60 dark:from-background-dark/90 dark:via-background-dark/80 dark:to-background-dark/60"></div>
+            </div>
+
+            <div class="relative max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+                <div class="grid lg:grid-cols-2 gap-12 items-center">
+                    <!-- Hero Content -->
+                    <div class="animate-slide-up">
+                        <div class="inline-flex items-center gap-2 px-4 py-2 bg-accent-teal/10 dark:bg-accent-teal/20 text-accent-teal rounded-full text-sm font-bold uppercase tracking-wider mb-8">
+                            <span class="material-symbols-outlined text-base">verified_user</span>
+                            HIPAA Compliant & Secure
+                        </div>
+                        
+                        <h1 class="text-5xl md:text-6xl lg:text-7xl font-black leading-tight mb-6">
+                            <span class="block">Elevating</span>
+                            <span class="gradient-text">Healthcare Excellence</span>
+                            <span class="block">in Downtown LA</span>
+                        </h1>
+                        
+                        <p class="text-xl text-gray-600 dark:text-gray-400 leading-relaxed mb-10 max-w-2xl">
+                            Experience the future of coordinated medical care. Our team-based approach ensures every aspect of your health journey is seamlessly integrated for optimal outcomes.
+                        </p>
+                        
+                        <div class="flex flex-col sm:flex-row gap-4 mb-12">
+                            <button id="heroAppointmentBtn" class="premium-btn text-white px-8 py-4 rounded-xl font-bold text-lg shadow-xl hover:shadow-2xl transition-all duration-300">
+                                <span class="flex items-center justify-center gap-2">
+                                    <span class="material-symbols-outlined">calendar_month</span>
+                                    Book Premium Consultation
+                                </span>
+                            </button>
+                            <button id="heroCallBtn" class="px-8 py-4 rounded-xl border-2 border-primary dark:border-primary-dark text-primary dark:text-primary-dark font-bold text-lg hover:bg-primary/5 transition-all duration-300">
+                                <span class="flex items-center justify-center gap-2">
+                                    <span class="material-symbols-outlined">call</span>
+                                    Call Now
+                                </span>
+                            </button>
+                        </div>
+                        
+                        <!-- Trust Indicators -->
+                        <div class="flex flex-wrap items-center gap-8">
+                            <div class="flex items-center gap-4">
+                                <div class="flex -space-x-3">
+                                    <img src="https://images.unsplash.com/photo-1594824434340-7e7dfc37c89a?ixlib=rb-4.0.3&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D&auto=format&fit=crop&w=100&q=80" alt="Patient" class="w-10 h-10 rounded-full border-2 border-white dark:border-background-dark object-cover">
+                                    <img src="https://images.unsplash.com/photo-1622253692010-333f2da6031d?ixlib=rb-4.0.3&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D&auto=format&fit=crop&w=100&q=80" alt="Patient" class="w-10 h-10 rounded-full border-2 border-white dark:border-background-dark object-cover">
+                                    <img src="https://images.unsplash.com/photo-1582750433449-648ed127bb54?ixlib=rb-4.0.3&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D&auto=format&fit=crop&w=100&q=80" alt="Patient" class="w-10 h-10 rounded-full border-2 border-white dark:border-background-dark object-cover">
+                                </div>
+                                <div>
+                                    <p class="font-bold">5,000+ Patients</p>
+                                    <p class="text-sm text-gray-500 dark:text-gray-400">Trust Our Care</p>
+                                </div>
+                            </div>
+                            
+                            <div class="hidden md:block">
+                                <div class="flex items-center gap-2">
+                                    <div class="flex text-yellow-400">
+                                        <span class="material-symbols-outlined">star</span>
+                                        <span class="material-symbols-outlined">star</span>
+                                        <span class="material-symbols-outlined">star</span>
+                                        <span class="material-symbols-outlined">star</span>
+                                        <span class="material-symbols-outlined">star</span>
+                                    </div>
+                                    <span class="font-bold">5.0</span>
+                                </div>
+                                <p class="text-sm text-gray-500 dark:text-gray-400">Google Reviews</p>
+                            </div>
+                        </div>
+                    </div>
+
+                    <!-- Hero Image -->
+                    <div class="relative animate-float">
+                        <div class="relative rounded-3xl overflow-hidden shadow-2xl">
+                            <img src="https://images.unsplash.com/photo-1579684385127-1ef15d508118?ixlib=rb-4.0.3&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D&auto=format&fit=crop&w=1480&q=80" alt="Modern Medical Clinic Interior" class="w-full h-[500px] object-cover">
+                            
+                            <!-- Floating Elements -->
+                            <div class="absolute -top-4 -right-4 w-24 h-24 rounded-2xl bg-gradient-to-br from-premium-gold to-amber-400 flex items-center justify-center shadow-xl animate-pulse">
+                                <span class="material-symbols-outlined text-white text-3xl">verified</span>
+                            </div>
+                            
+                            <div class="absolute -bottom-4 -left-4 w-20 h-20 rounded-2xl bg-gradient-to-br from-accent-teal to-emerald-500 flex items-center justify-center shadow-xl animate-pulse" style="animation-delay: 0.5s;">
+                                <span class="material-symbols-outlined text-white text-2xl">security</span>
+                            </div>
+                        </div>
+                        
+                        <!-- Stats Cards -->
+                        <div class="absolute -bottom-8 left-8 right-8">
+                            <div class="grid grid-cols-3 gap-4">
+                                <div class="bg-white dark:bg-gray-800 rounded-xl p-4 shadow-xl">
+                                    <p class="text-2xl font-bold text-primary">15+</p>
+                                    <p class="text-sm text-gray-500">Years Experience</p>
+                                </div>
+                                <div class="bg-white dark:bg-gray-800 rounded-xl p-4 shadow-xl">
+                                    <p class="text-2xl font-bold text-accent-teal">98%</p>
+                                    <p class="text-sm text-gray-500">Patient Satisfaction</p>
+                                </div>
+                                <div class="bg-white dark:bg-gray-800 rounded-xl p-4 shadow-xl">
+                                    <p class="text-2xl font-bold text-premium-gold">24/7</p>
+                                    <p class="text-sm text-gray-500">Care Support</p>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Premium Services Section -->
+        <section id="services" class="py-20 bg-gradient-to-b from-white to-gray-50 dark:from-background-dark dark:to-gray-900">
+            <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+                <div class="text-center mb-16">
+                    <div class="inline-flex items-center gap-2 px-4 py-2 bg-primary/10 dark:bg-primary/20 text-primary rounded-full text-sm font-bold uppercase tracking-wider mb-4">
+                        <span class="material-symbols-outlined">diamond</span>
+                        Premium Services
+                    </div>
+                    <h2 class="text-4xl md:text-5xl font-black mb-6">Exceptional Care,<br><span class="gradient-text">Extraordinary Results</span></h2>
+                    <p class="text-xl text-gray-600 dark:text-gray-400 max-w-3xl mx-auto">
+                        Our comprehensive suite of medical services is designed to provide complete care coordination under one roof.
+                    </p>
+                </div>
+
+                <div class="grid md:grid-cols-2 lg:grid-cols-3 gap-8">
+                    <!-- Service Card 1 - PRIMARY CARE CONSULTATION UPDATED -->
+                    <div class="premium-card bg-white dark:bg-gray-800 rounded-2xl p-8 border border-gray-200 dark:border-gray-700">
+                        <div class="w-full h-48 rounded-xl mb-6 overflow-hidden">
+                            <img src="https://images.unsplash.com/photo-1582750433449-648ed127bb54?ixlib=rb-4.0.3&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D&auto=format&fit=crop&w=1470&q=80" alt="Primary Care Consultation - Doctor consulting with patient" class="w-full h-full object-cover">
+                        </div>
+                        <h3 class="text-2xl font-bold mb-4">Comprehensive Primary Care</h3>
+                        <p class="text-gray-600 dark:text-gray-400 mb-6">
+                            Personalized healthcare plans with 60-minute initial consultations and continuous wellness monitoring.
+                        </p>
+                        <ul class="space-y-3 mb-8">
+                            <li class="flex items-center gap-3">
+                                <span class="material-symbols-outlined text-green-500">check_circle</span>
+                                <span>Annual Physical Exams</span>
+                            </li>
+                            <li class="flex items-center gap-3">
+                                <span class="material-symbols-outlined text-green-500">check_circle</span>
+                                <span>Preventive Screenings</span>
+                            </li>
+                            <li class="flex items-center gap-3">
+                                <span class="material-symbols-outlined text-green-500">check_circle</span>
+                                <span>Chronic Disease Management</span>
+                            </li>
+                        </ul>
+                        <button id="service1Btn" class="text-primary font-semibold flex items-center gap-2 group">
+                            Learn More
+                            <span class="material-symbols-outlined text-lg group-hover:translate-x-2 transition-transform">arrow_forward</span>
+                        </button>
+                    </div>
+
+                    <!-- Service Card 2 - SPECIALIST COORDINATION UPDATED -->
+                    <div class="premium-card bg-white dark:bg-gray-800 rounded-2xl p-8 border border-gray-200 dark:border-gray-700">
+                        <div class="w-full h-48 rounded-xl mb-6 overflow-hidden">
+                            <img src="https://images.unsplash.com/photo-1576091160550-2173dba999ef?ixlib=rb-4.0.3&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D&auto=format&fit=crop&w=1470&q=80" alt="Specialist Coordination - Medical team collaboration" class="w-full h-full object-cover">
+                        </div>
+                        <h3 class="text-2xl font-bold mb-4">Specialist Coordination</h3>
+                        <p class="text-gray-600 dark:text-gray-400 mb-6">
+                            Seamless integration with top specialists across Los Angeles, managed by your dedicated care coordinator.
+                        </p>
+                        <ul class="space-y-3 mb-8">
+                            <li class="flex items-center gap-3">
+                                <span class="material-symbols-outlined text-green-500">check_circle</span>
+                                <span>Priority Specialist Access</span>
+                            </li>
+                            <li class="flex items-center gap-3">
+                                <span class="material-symbols-outlined text-green-500">check_circle</span>
+                                <span>Unified Medical Records</span>
+                            </li>
+                            <li class="flex items-center gap-3">
+                                <span class="material-symbols-outlined text-green-500">check_circle</span>
+                                <span>Treatment Plan Alignment</span>
+                            </li>
+                        </ul>
+                        <button id="service2Btn" class="text-primary font-semibold flex items-center gap-2 group">
+                            Learn More
+                            <span class="material-symbols-outlined text-lg group-hover:translate-x-2 transition-transform">arrow_forward</span>
+                        </button>
+                    </div>
+
+                    <!-- Service Card 3 -->
+                    <div class="premium-card bg-white dark:bg-gray-800 rounded-2xl p-8 border border-gray-200 dark:border-gray-700">
+                        <div class="w-full h-48 rounded-xl mb-6 overflow-hidden">
+                            <img src="https://images.unsplash.com/photo-1559757148-5c350d0d3c56?ixlib=rb-4.0.3&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D&auto=format&fit=crop&w=1470&q=80" alt="Advanced Diagnostics" class="w-full h-full object-cover">
+                        </div>
+                        <h3 class="text-2xl font-bold mb-4">Advanced Diagnostics</h3>
+                        <p class="text-gray-600 dark:text-gray-400 mb-6">
+                            State-of-the-art diagnostic facilities with same-day results and expert interpretation.
+                        </p>
+                        <ul class="space-y-3 mb-8">
+                            <li class="flex items-center gap-3">
+                                <span class="material-symbols-outlined text-green-500">check_circle</span>
+                                <span>Advanced Imaging Center</span>
+                            </li>
+                            <li class="flex items-center gap-3">
+                                <span class="material-symbols-outlined text-green-500">check_circle</span>
+                                <span>Comprehensive Lab Services</span>
+                            </li>
+                            <li class="flex items-center gap-3">
+                                <span class="material-symbols-outlined text-green-500">check_circle</span>
+                                <span>Genetic Testing</span>
+                            </li>
+                        </ul>
+                        <button id="service3Btn" class="text-primary font-semibold flex items-center gap-2 group">
+                            Learn More
+                            <span class="material-symbols-outlined text-lg group-hover:translate-x-2 transition-transform">arrow_forward</span>
+                        </button>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Why Choose Us Section -->
+        <section class="py-20 bg-gradient-to-br from-primary/5 to-accent-teal/5 dark:from-primary/10 dark:to-accent-teal/10">
+            <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+                <div class="grid lg:grid-cols-2 gap-16 items-center">
+                    <div>
+                        <div class="inline-flex items-center gap-2 px-4 py-2 bg-white dark:bg-gray-800 text-primary rounded-full text-sm font-bold uppercase tracking-wider mb-6">
+                            <span class="material-symbols-outlined">auto_awesome</span>
+                            The DC3 Difference
+                        </div>
+                        <h2 class="text-4xl md:text-5xl font-black mb-8">Redefining<br><span class="gradient-text">Healthcare Excellence</span></h2>
+                        
+                        <div class="space-y-8">
+                            <div class="flex gap-6">
+                                <div class="flex-shrink-0">
+                                    <div class="w-14 h-14 rounded-xl bg-gradient-to-br from-primary to-blue-600 flex items-center justify-center">
+                                        <span class="material-symbols-outlined text-white text-2xl">groups</span>
+                                    </div>
+                                </div>
+                                <div>
+                                    <h3 class="text-xl font-bold mb-2">Team-Based Care Model</h3>
+                                    <p class="text-gray-600 dark:text-gray-400">
+                                        Multiple specialists collaborate on your case, ensuring comprehensive treatment plans with no communication gaps.
+                                    </p>
+                                </div>
+                            </div>
+                            
+                            <div class="flex gap-6">
+                                <div class="flex-shrink-0">
+                                    <div class="w-14 h-14 rounded-xl bg-gradient-to-br from-accent-teal to-emerald-600 flex items-center justify-center">
+                                        <span class="material-symbols-outlined text-white text-2xl">schedule</span>
+                                    </div>
+                                </div>
+                                <div>
+                                    <h3 class="text-xl font-bold mb-2">Extended Appointment Times</h3>
+                                    <p class="text-gray-600 dark:text-gray-400">
+                                        60-minute initial consultations and 30-minute follow-ups ensure all your questions are thoroughly addressed.
+                                    </p>
+                                </div>
+                            </div>
+                            
+                            <div class="flex gap-6">
+                                <div class="flex-shrink-0">
+                                    <div class="w-14 h-14 rounded-xl bg-gradient-to-br from-premium-gold to-amber-500 flex items-center justify-center">
+                                        <span class="material-symbols-outlined text-white text-2xl">security</span>
+                                    </div>
+                                </div>
+                                <div>
+                                    <h3 class="text-xl font-bold mb-2">Enterprise-Grade Security</h3>
+                                    <p class="text-gray-600 dark:text-gray-400">
+                                        HIPAA-compliant infrastructure with military-grade encryption protects your sensitive health information.
+                                    </p>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+
+                    <!-- Medical Team Image -->
+                    <div class="relative">
+                        <div class="rounded-3xl overflow-hidden shadow-2xl">
+                            <img src="https://images.unsplash.com/photo-1551601651-2a8555f1a136?ixlib=rb-4.0.3&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D&auto=format&fit=crop&w=1470&q=80" alt="Medical Team Collaboration" class="w-full h-[500px] object-cover">
+                        </div>
+                        <div class="absolute -bottom-6 -right-6 bg-white dark:bg-background-dark p-6 rounded-xl shadow-xl border border-gray-200 dark:border-gray-800 max-w-[240px]">
+                            <p class="text-primary font-bold text-2xl">24/7</p>
+                            <p class="text-sm font-medium text-gray-600 dark:text-gray-400">Coordinated support for all registered patients</p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Expert Team Section -->
+        <section id="team" class="py-20">
+            <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+                <div class="text-center mb-16">
+                    <div class="inline-flex items-center gap-2 px-4 py-2 bg-accent-teal/10 dark:bg-accent-teal/20 text-accent-teal rounded-full text-sm font-bold uppercase tracking-wider mb-4">
+                        <span class="material-symbols-outlined">psychiatry</span>
+                        Meet Our Experts
+                    </div>
+                    <h2 class="text-4xl md:text-5xl font-black mb-6">World-Class<br><span class="gradient-text">Medical Specialists</span></h2>
+                    <p class="text-xl text-gray-600 dark:text-gray-400 max-w-3xl mx-auto">
+                        Our team of board-certified physicians brings together decades of experience and cutting-edge expertise.
+                    </p>
+                </div>
+
+                <div class="grid md:grid-cols-2 lg:grid-cols-3 gap-8 mb-16">
+                    <!-- Team Member 1 -->
+                    <div class="premium-card group">
+                        <div class="relative overflow-hidden rounded-2xl mb-6">
+                            <img src="https://images.unsplash.com/photo-1612349317150-e413f6a5b16d?ixlib=rb-4.0.3&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D&auto=format&fit=crop&w=1470&q=80" alt="Dr. Sarah Chen, MD" class="w-full h-64 object-cover">
+                            <div class="absolute inset-0 bg-gradient-to-t from-black/60 to-transparent opacity-0 group-hover:opacity-100 transition-opacity duration-300 flex items-end p-6">
+                                <button class="w-full premium-btn text-white py-3 rounded-lg font-semibold">
+                                    View Full Profile
+                                </button>
+                            </div>
+                        </div>
+                        <div class="text-center">
+                            <h3 class="text-2xl font-bold mb-2">Dr. Sarah Chen, MD</h3>
+                            <p class="text-primary font-semibold mb-4">Internal Medicine Specialist</p>
+                            <p class="text-gray-600 dark:text-gray-400 mb-6">
+                                Board-certified with 15+ years of experience in comprehensive adult medicine.
+                            </p>
+                            <div class="flex justify-center gap-4">
+                                <span class="px-3 py-1 bg-primary/10 text-primary rounded-full text-sm font-medium">Harvard Medical</span>
+                                <span class="px-3 py-1 bg-accent-teal/10 text-accent-teal rounded-full text-sm font-medium">15+ Years</span>
+                            </div>
+                        </div>
+                    </div>
+
+                    <!-- Team Member 2 -->
+                    <div class="premium-card group">
+                        <div class="relative overflow-hidden rounded-2xl mb-6">
+                            <img src="https://images.unsplash.com/photo-1537368910025-700350fe46c7?ixlib=rb-4.0.3&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D&auto=format&fit=crop&w=1470&q=80" alt="Dr. Michael Rodriguez, PhD" class="w-full h-64 object-cover">
+                            <div class="absolute inset-0 bg-gradient-to-t from-black/60 to-transparent opacity-0 group-hover:opacity-100 transition-opacity duration-300 flex items-end p-6">
+                                <button class="w-full premium-btn text-white py-3 rounded-lg font-semibold">
+                                    View Full Profile
+                                </button>
+                            </div>
+                        </div>
+                        <div class="text-center">
+                            <h3 class="text-2xl font-bold mb-2">Dr. Michael Rodriguez, PhD</h3>
+                            <p class="text-primary font-semibold mb-4">Clinical Psychologist</p>
+                            <p class="text-gray-600 dark:text-gray-400 mb-6">
+                                Specializing in integrated mental health and chronic illness management.
+                            </p>
+                            <div class="flex justify-center gap-4">
+                                <span class="px-3 py-1 bg-primary/10 text-primary rounded-full text-sm font-medium">Stanford PhD</span>
+                                <span class="px-3 py-1 bg-accent-teal/10 text-accent-teal rounded-full text-sm font-medium">Mind-Body</span>
+                            </div>
+                        </div>
+                    </div>
+
+                    <!-- Team Member 3 -->
+                    <div class="premium-card group">
+                        <div class="relative overflow-hidden rounded-2xl mb-6">
+                            <img src="https://images.unsplash.com/photo-1559839734-2b71ea197ec2?ixlib=rb-4.0.3&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D&auto=format&fit=crop&w=1470&q=80" alt="Dr. Elena Martinez, MD" class="w-full h-64 object-cover">
+                            <div class="absolute inset-0 bg-gradient-to-t from-black/60 to-transparent opacity-0 group-hover:opacity-100 transition-opacity duration-300 flex items-end p-6">
+                                <button class="w-full premium-btn text-white py-3 rounded-lg font-semibold">
+                                    View Full Profile
+                                </button>
+                            </div>
+                        </div>
+                        <div class="text-center">
+                            <h3 class="text-2xl font-bold mb-2">Dr. Elena Martinez, MD</h3>
+                            <p class="text-primary font-semibold mb-4">Cardiologist</p>
+                            <p class="text-gray-600 dark:text-gray-400 mb-6">
+                                Fellowship-trained in preventive cardiology and advanced cardiac imaging.
+                            </p>
+                            <div class="flex justify-center gap-4">
+                                <span class="px-3 py-1 bg-primary/10 text-primary rounded-full text-sm font-medium">Johns Hopkins</span>
+                                <span class="px-3 py-1 bg-accent-teal/10 text-accent-teal rounded-full text-sm font-medium">FACC</span>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+                
+                <div class="text-center">
+                    <button id="teamCallBtn" class="premium-btn text-white px-8 py-4 rounded-xl font-bold text-lg shadow-xl hover:shadow-2xl transition-all duration-300">
+                        <span class="flex items-center justify-center gap-2">
+                            <span class="material-symbols-outlined">call</span>
+                            Consult With Our Specialists
+                        </span>
+                    </button>
+                </div>
+            </div>
+        </section>
+
+        <!-- Patient Experience Section -->
+        <section id="experience" class="py-20 bg-gradient-to-b from-gray-50 to-white dark:from-gray-900 dark:to-background-dark">
+            <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+                <div class="text-center mb-16">
+                    <div class="inline-flex items-center gap-2 px-4 py-2 bg-premium-gold/10 dark:bg-premium-gold/20 text-premium-gold rounded-full text-sm font-bold uppercase tracking-wider mb-4">
+                        <span class="material-symbols-outlined">star</span>
+                        Premium Experience
+                    </div>
+                    <h2 class="text-4xl md:text-5xl font-black mb-6">Unparalleled<br><span class="gradient-text">Patient Satisfaction</span></h2>
+                </div>
+
+                <!-- Testimonials with Image -->
+                <div class="grid lg:grid-cols-2 gap-12 mb-16">
+                    <div class="relative rounded-3xl overflow-hidden shadow-2xl">
+                        <img src="https://images.unsplash.com/photo-1579684385127-1ef15d508118?ixlib=rb-4.0.3&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D&auto=format&fit=crop&w=1470&q=80" alt="Patient Care Experience" class="w-full h-full object-cover">
+                        <div class="absolute inset-0 bg-gradient-to-t from-black/70 to-transparent flex items-end p-8">
+                            <div class="text-white">
+                                <p class="text-2xl font-elegant italic mb-4">"The coordinated care at DC3 transformed my healthcare experience."</p>
+                                <p class="font-bold">— Sarah Johnson, Patient since 2021</p>
+                            </div>
+                        </div>
+                    </div>
+                    
+                    <div class="space-y-6">
+                        <div class="bg-white dark:bg-gray-800 rounded-2xl p-8 shadow-xl">
+                            <div class="flex items-center gap-4 mb-6">
+                                <div class="w-16 h-16 rounded-full bg-gradient-to-br from-primary to-accent-teal flex items-center justify-center text-white text-2xl font-bold">
+                                    SJ
+                                </div>
+                                <div>
+                                    <h4 class="text-xl font-bold">Sarah Johnson</h4>
+                                    <p class="text-gray-500 dark:text-gray-400">Patient since 2021</p>
+                                </div>
+                                <div class="ml-auto flex text-yellow-400">
+                                    <span class="material-symbols-outlined">star</span>
+                                    <span class="material-symbols-outlined">star</span>
+                                    <span class="material-symbols-outlined">star</span>
+                                    <span class="material-symbols-outlined">star</span>
+                                    <span class="material-symbols-outlined">star</span>
+                                </div>
+                            </div>
+                            <blockquote class="text-lg font-elegant italic text-gray-700 dark:text-gray-300 leading-relaxed">
+                                "From seamless specialist referrals to personalized attention, every detail was handled with excellence. This is what healthcare should feel like."
+                            </blockquote>
+                        </div>
+                        
+                        <div class="bg-white dark:bg-gray-800 rounded-2xl p-8 shadow-xl">
+                            <div class="flex items-center gap-4 mb-6">
+                                <div class="w-16 h-16 rounded-full bg-gradient-to-br from-accent-teal to-emerald-500 flex items-center justify-center text-white text-2xl font-bold">
+                                    MC
+                                </div>
+                                <div>
+                                    <h4 class="text-xl font-bold">Michael Chen</h4>
+                                    <p class="text-gray-500 dark:text-gray-400">Enterprise Client</p>
+                                </div>
+                                <div class="ml-auto flex text-yellow-400">
+                                    <span class="material-symbols-outlined">star</span>
+                                    <span class="material-symbols-outlined">star</span>
+                                    <span class="material-symbols-outlined">star</span>
+                                    <span class="material-symbols-outlined">star</span>
+                                    <span class="material-symbols-outlined">star</span>
+                                </div>
+                            </div>
+                            <blockquote class="text-lg font-elegant italic text-gray-700 dark:text-gray-300 leading-relaxed">
+                                "Our corporate partnership with DC3 has significantly improved employee health outcomes and reduced sick days by 30%."
+                            </blockquote>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Stats Grid -->
+                <div class="grid md:grid-cols-4 gap-6">
+                    <div class="bg-white dark:bg-gray-800 rounded-2xl p-6 text-center">
+                        <div class="text-4xl font-black gradient-text mb-2">1,200+</div>
+                        <p class="font-semibold">Five-Star Reviews</p>
+                    </div>
+                    <div class="bg-white dark:bg-gray-800 rounded-2xl p-6 text-center">
+                        <div class="text-4xl font-black gradient-text mb-2">5.0</div>
+                        <p class="font-semibold">Google Rating</p>
+                    </div>
+                    <div class="bg-white dark:bg-gray-800 rounded-2xl p-6 text-center">
+                        <div class="text-4xl font-black gradient-text mb-2">98%</div>
+                        <p class="font-semibold">Would Recommend</p>
+                    </div>
+                    <div class="bg-white dark:bg-gray-800 rounded-2xl p-6 text-center">
+                        <div class="text-4xl font-black gradient-text mb-2">15 min</div>
+                        <p class="font-semibold">Response Time</p>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Contact & Location Section -->
+        <section id="contact" class="py-20 bg-gradient-to-br from-primary/5 via-white to-accent-teal/5 dark:from-primary/10 dark:via-background-dark dark:to-accent-teal/10">
+            <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+                <div class="text-center mb-16">
+                    <div class="inline-flex items-center gap-2 px-4 py-2 bg-primary/10 dark:bg-primary/20 text-primary rounded-full text-sm font-bold uppercase tracking-wider mb-4">
+                        <span class="material-symbols-outlined">location_on</span>
+                        Visit Us
+                    </div>
+                    <h2 class="text-4xl md:text-5xl font-black mb-6">Experience Premium Care<br><span class="gradient-text">In Person</span></h2>
+                </div>
+
+                <div class="grid lg:grid-cols-2 gap-12">
+                    <!-- Contact Form -->
+                    <div class="bg-white dark:bg-gray-800 rounded-3xl p-8 shadow-2xl">
+                        <h3 class="text-3xl font-bold mb-8">Schedule Your Consultation</h3>
+                        
+                        <form id="contactForm" class="space-y-6">
+                            <div class="grid md:grid-cols-2 gap-6">
+                                <div>
+                                    <label class="block text-sm font-semibold mb-2">First Name *</label>
+                                    <input type="text" required class="w-full px-4 py-3 rounded-xl border border-gray-300 dark:border-gray-700 bg-transparent focus:ring-2 focus:ring-primary focus:border-transparent transition-all">
+                                </div>
+                                <div>
+                                    <label class="block text-sm font-semibold mb-2">Last Name *</label>
+                                    <input type="text" required class="w-full px-4 py-3 rounded-xl border border-gray-300 dark:border-gray-700 bg-transparent focus:ring-2 focus:ring-primary focus:border-transparent transition-all">
+                                </div>
+                            </div>
+                            
+                            <div>
+                                <label class="block text-sm font-semibold mb-2">Email Address *</label>
+                                <input type="email" required class="w-full px-4 py-3 rounded-xl border border-gray-300 dark:border-gray-700 bg-transparent focus:ring-2 focus:ring-primary focus:border-transparent transition-all">
+                            </div>
+                            
+                            <div>
+                                <label class="block text-sm font-semibold mb-2">Phone Number *</label>
+                                <input type="tel" required class="w-full px-4 py-3 rounded-xl border border-gray-300 dark:border-gray-700 bg-transparent focus:ring-2 focus:ring-primary focus:border-transparent transition-all">
+                            </div>
+                            
+                            <div>
+                                <label class="block text-sm font-semibold mb-2">Service Interest</label>
+                                <select class="w-full px-4 py-3 rounded-xl border border-gray-300 dark:border-gray-700 bg-transparent focus:ring-2 focus:ring-primary focus:border-transparent transition-all">
+                                    <option>Select a service</option>
+                                    <option>Primary Care Consultation</option>
+                                    <option>Specialist Coordination</option>
+                                    <option>Comprehensive Health Assessment</option>
+                                    <option>Executive Health Program</option>
+                                </select>
+                            </div>
+                            
+                            <div>
+                                <label class="block text-sm font-semibold mb-2">Message</label>
+                                <textarea rows="4" class="w-full px-4 py-3 rounded-xl border border-gray-300 dark:border-gray-700 bg-transparent focus:ring-2 focus:ring-primary focus:border-transparent transition-all"></textarea>
+                            </div>
+                            
+                            <button type="submit" class="w-full premium-btn text-white py-4 rounded-xl font-bold text-lg shadow-xl hover:shadow-2xl transition-all duration-300">
+                                Request Premium Consultation
+                            </button>
+                            
+                            <p class="text-sm text-gray-500 dark:text-gray-400 text-center">
+                                Our care coordinator will contact you within 15 minutes during business hours.
+                            </p>
+                        </form>
+                    </div>
+
+                    <!-- Location & Info -->
+                    <div class="space-y-8">
+                        <!-- Clinic Info with Image -->
+                        <div class="bg-white dark:bg-gray-800 rounded-3xl p-8 shadow-2xl">
+                            <div class="w-full h-48 rounded-xl mb-6 overflow-hidden">
+                                <img src="https://images.unsplash.com/photo-1519494026892-80bbd2d6fd0d?ixlib=rb-4.0.3&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D&auto=format&fit=crop&w=1470&q=80" alt="DC3 Clinic Location" class="w-full h-full object-cover">
+                            </div>
+                            
+                            <div class="space-y-4 mb-8">
+                                <div class="flex items-start gap-4">
+                                    <span class="material-symbols-outlined text-primary mt-1">home_pin</span>
+                                    <div>
+                                        <p class="font-semibold">800 S Hope Street</p>
+                                        <p class="text-gray-600 dark:text-gray-400">Los Angeles, CA 90017</p>
+                                    </div>
+                                </div>
+                                
+                                <div class="flex items-start gap-4">
+                                    <span class="material-symbols-outlined text-primary mt-1">schedule</span>
+                                    <div>
+                                        <p class="font-semibold">Hours of Operation</p>
+                                        <p class="text-gray-600 dark:text-gray-400">Mon-Fri: 8:00 AM - 6:00 PM</p>
+                                        <p class="text-gray-600 dark:text-gray-400">Saturday: 9:00 AM - 1:00 PM</p>
+                                        <p class="text-gray-600 dark:text-gray-400">Sunday: Emergency Only</p>
+                                    </div>
+                                </div>
+                                
+                                <div class="flex items-start gap-4">
+                                    <span class="material-symbols-outlined text-primary mt-1">parking</span>
+                                    <div>
+                                        <p class="font-semibold">Valet Parking Available</p>
+                                        <p class="text-gray-600 dark:text-gray-400">Complimentary for patients</p>
+                                    </div>
+                                </div>
+                            </div>
+                            
+                            <div class="grid grid-cols-2 gap-4">
+                                <button onclick="window.open('https://maps.google.com/?q=800+S+Hope+St+Los+Angeles+CA+90017', '_blank')" class="px-6 py-3 border-2 border-primary text-primary rounded-xl font-semibold hover:bg-primary/5 transition-all flex items-center justify-center gap-2">
+                                    <span class="material-symbols-outlined">directions</span>
+                                    Get Directions
+                                </button>
+                                <button id="locationCallBtn" class="premium-btn text-white px-6 py-3 rounded-xl font-semibold shadow-lg flex items-center justify-center gap-2">
+                                    <span class="material-symbols-outlined">call</span>
+                                    Call Location
+                                </button>
+                            </div>
+                        </div>
+
+                        <!-- Emergency Card with Image -->
+                        <div class="relative rounded-3xl overflow-hidden shadow-2xl">
+                            <img src="https://images.unsplash.com/photo-1579684385127-1ef15d508118?ixlib=rb-4.0.3&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D&auto=format&fit=crop&w=1470&q=80" alt="Emergency Medical Care" class="w-full h-48 object-cover">
+                            <div class="absolute inset-0 bg-gradient-to-br from-red-600/80 to-orange-600/80 flex flex-col justify-center p-8 text-white">
+                                <div class="flex items-center gap-4 mb-4">
+                                    <span class="material-symbols-outlined text-4xl">emergency</span>
+                                    <div>
+                                        <h4 class="text-2xl font-bold">Medical Emergency?</h4>
+                                        <p class="text-red-100">Immediate assistance available</p>
+                                    </div>
+                                </div>
+                                <p class="mb-6 text-red-50">
+                                    For life-threatening emergencies, please call 911 or visit the nearest emergency room immediately.
+                                </p>
+                                <div class="grid grid-cols-2 gap-4">
+                                    <button onclick="window.location.href='tel:911'" class="bg-white text-red-600 px-4 py-2 rounded-xl font-bold hover:bg-red-50 transition-all flex items-center justify-center gap-2">
+                                        <span class="material-symbols-outlined">emergency</span>
+                                        Call 911
+                                    </button>
+                                    <button onclick="window.open('https://www.google.com/maps/search/emergency+room+near+me', '_blank')" class="bg-red-600/30 backdrop-blur-sm border-2 border-white/30 text-white px-4 py-2 rounded-xl font-bold hover:bg-red-600/40 transition-all flex items-center justify-center gap-2">
+                                        <span class="material-symbols-outlined">local_hospital</span>
+                                        Find ER
+                                    </button>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Final CTA Section with Image -->
+        <section class="py-20 bg-gradient-to-br from-primary via-primary-dark to-blue-900 relative overflow-hidden">
+            <!-- Background Image -->
+            <div class="absolute inset-0">
+                <img src="https://images.unsplash.com/photo-1551601651-2a8555f1a136?ixlib=rb-4.0.3&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D&auto=format&fit=crop&w=1470&q=80" alt="Medical Team" class="w-full h-full object-cover opacity-20">
+            </div>
+            
+            <div class="relative max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 text-center">
+                <div class="max-w-3xl mx-auto">
+                    <h2 class="text-4xl md:text-5xl font-black text-white mb-8">
+                        Ready to Experience<br>
+                        <span class="bg-gradient-to-r from-accent-teal to-emerald-400 bg-clip-text text-transparent">Premium Healthcare?</span>
+                    </h2>
+                    
+                    <p class="text-xl text-blue-100 mb-12">
+                        Join thousands of satisfied patients who have transformed their healthcare experience with DC3 Clinic's coordinated care model.
+                    </p>
+                    
+                    <div class="flex flex-col sm:flex-row gap-6 justify-center">
+                        <button id="finalAppointmentBtn" class="bg-white text-primary px-8 py-4 rounded-xl font-bold text-lg shadow-2xl hover:shadow-3xl hover:scale-105 transition-all duration-300">
+                            <span class="flex items-center justify-center gap-2">
+                                <span class="material-symbols-outlined">calendar_month</span>
+                                Book Your First Visit
+                            </span>
+                        </button>
+                        <button id="finalCallBtn" class="bg-transparent border-2 border-white text-white px-8 py-4 rounded-xl font-bold text-lg hover:bg-white/10 transition-all duration-300">
+                            <span class="flex items-center justify-center gap-2">
+                                <span class="material-symbols-outlined">call</span>
+                                Speak With Our Team
+                            </span>
+                        </button>
+                    </div>
+                    
+                    <p class="text-blue-200 mt-12 flex items-center justify-center gap-2">
+                        <span class="material-symbols-outlined">verified_user</span>
+                        HIPAA Compliant • 24/7 Emergency Support • Same-Day Appointments Available
+                    </p>
+                </div>
+            </div>
+        </section>
+    </main>
+
+    <!-- Footer -->
+    <footer class="bg-gray-900 text-white pt-16 pb-8">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="grid md:grid-cols-2 lg:grid-cols-4 gap-12 mb-12">
+                <!-- Company Info -->
+                <div>
+                    <div class="flex items-center gap-3 mb-6">
+                        <div class="w-10 h-10 rounded-lg bg-gradient-to-br from-primary to-accent-teal flex items-center justify-center">
+                            <span class="material-symbols-outlined text-white">health_and_safety</span>
+                        </div>
+                        <div>
+                            <h3 class="text-xl font-bold">DC3 Clinic</h3>
+                            <p class="text-sm text-gray-400">Premium Coordinated Care</p>
+                        </div>
+                    </div>
+                    <p class="text-gray-400 mb-6">
+                        Setting the standard for excellence in coordinated healthcare in Downtown Los Angeles.
+                    </p>
+                    <!-- Social Media Icons Removed -->
+                </div>
+
+                <!-- Quick Links -->
+                <div>
+                    <h4 class="text-lg font-bold mb-6">Quick Links</h4>
+                    <ul class="space-y-4">
+                        <li><a href="#home" class="text-gray-400 hover:text-white transition-colors">Home</a></li>
+                        <li><a href="#services" class="text-gray-400 hover:text-white transition-colors">Services</a></li>
+                        <li><a href="#team" class="text-gray-400 hover:text-white transition-colors">Our Team</a></li>
+                        <li><a href="#experience" class="text-gray-400 hover:text-white transition-colors">Patient Experience</a></li>
+                        <li><a href="#contact" class="text-gray-400 hover:text-white transition-colors">Contact Us</a></li>
+                    </ul>
+                </div>
+
+                <!-- Services -->
+                <div>
+                    <h4 class="text-lg font-bold mb-6">Our Services</h4>
+                    <ul class="space-y-4">
+                        <li><a href="#services" class="text-gray-400 hover:text-white transition-colors">Primary Care</a></li>
+                        <li><a href="#services" class="text-gray-400 hover:text-white transition-colors">Specialist Coordination</a></li>
+                        <li><a href="#services" class="text-gray-400 hover:text-white transition-colors">Chronic Disease Management</a></li>
+                        <li><a href="#services" class="text-gray-400 hover:text-white transition-colors">Preventive Health</a></li>
+                        <li><a href="#services" class="text-gray-400 hover:text-white transition-colors">Executive Health</a></li>
+                    </ul>
+                </div>
+
+                <!-- Contact Info -->
+                <div>
+                    <h4 class="text-lg font-bold mb-6">Contact Information</h4>
+                    <ul class="space-y-4">
+                        <li class="flex items-start gap-3">
+                            <span class="material-symbols-outlined text-primary mt-1">location_on</span>
+                            <span class="text-gray-400">800 S Hope St<br>Los Angeles, CA 90017</span>
+                        </li>
+                        <li class="flex items-center gap-3">
+                            <span class="material-symbols-outlined text-primary">call</span>
+                            <button id="footerCallBtn" class="text-gray-400 hover:text-white transition-colors text-left">Call Now</button>
+                        </li>
+                        <li class="flex items-center gap-3">
+                            <span class="material-symbols-outlined text-primary">mail</span>
+                            <span class="text-gray-400">info@dc3clinic.com</span>
+                        </li>
+                        <li class="flex items-center gap-3">
+                            <span class="material-symbols-outlined text-primary">schedule</span>
+                            <span class="text-gray-400">Mon-Fri: 8am-6pm</span>
+                        </li>
+                    </ul>
+                </div>
+            </div>
+
+            <!-- Bottom Bar -->
+            <div class="border-t border-gray-800 pt-8 flex flex-col md:flex-row justify-between items-center gap-6">
+                <p class="text-gray-400 text-sm">© 2024 DC3 Clinic. All rights reserved.</p>
+                <div class="flex flex-wrap gap-6 text-sm text-gray-400">
+                    <a href="#" class="hover:text-white transition-colors">Privacy Policy</a>
+                    <a href="#" class="hover:text-white transition-colors">Terms of Service</a>
+                    <a href="#" class="hover:text-white transition-colors">HIPAA Compliance</a>
+                    <a href="#" class="hover:text-white transition-colors">Accessibility</a>
+                </div>
+            </div>
+        </div>
+    </footer>
+
+    <!-- Confirmation Modal -->
+    <div id="confirmationModal" class="fixed inset-0 bg-black/50 z-[60] hidden items-center justify-center p-4">
+        <div class="bg-white dark:bg-gray-800 rounded-3xl p-8 max-w-md w-full shadow-2xl">
+            <div class="text-center mb-6">
+                <div class="w-20 h-20 rounded-full bg-green-100 dark:bg-green-900/30 flex items-center justify-center mx-auto mb-4">
+                    <span class="material-symbols-outlined text-green-600 dark:text-green-400 text-4xl">check_circle</span>
+                </div>
+                <h3 class="text-2xl font-bold mb-2">Request Received!</h3>
+                <p class="text-gray-600 dark:text-gray-400">Our care coordinator will contact you shortly.</p>
+            </div>
+            <button id="closeModal" class="w-full premium-btn text-white py-3 rounded-xl font-semibold">
+                Continue Browsing
+            </button>
+        </div>
+    </div>
+
+    <script>
+        // Mobile Menu
+        const mobileMenuBtn = document.getElementById('mobileMenuBtn');
+        const closeMobileMenu = document.getElementById('closeMobileMenu');
+        const mobileMenu = document.getElementById('mobileMenu');
+
+        mobileMenuBtn.addEventListener('click', () => {
+            mobileMenu.classList.remove('hidden');
+            setTimeout(() => {
+                mobileMenu.style.opacity = '1';
+            }, 10);
+        });
+
+        closeMobileMenu.addEventListener('click', () => {
+            mobileMenu.style.opacity = '0';
+            setTimeout(() => {
+                mobileMenu.classList.add('hidden');
+            }, 300);
+        });
+
+        // Call Now Functionality
+        const callButtons = [
+            'callNowBtn', 'headerCallBtn', 'mobileCallBtn', 'heroCallBtn',
+            'teamCallBtn', 'locationCallBtn', 'footerCallBtn', 'finalCallBtn',
+            'emergencyBtn', 'mobileEmergencyBtn', 'service1Btn', 'service2Btn', 'service3Btn'
+        ];
+
+        callButtons.forEach(buttonId => {
+            const button = document.getElementById(buttonId);
+            if (button) {
+                button.addEventListener('click', () => {
+                    document.getElementById('confirmationModal').classList.remove('hidden');
+                });
+            }
+        });
+
+        // Appointment Buttons
+        const appointmentButtons = ['heroAppointmentBtn', 'finalAppointmentBtn'];
+        appointmentButtons.forEach(buttonId => {
+            const button = document.getElementById(buttonId);
+            if (button) {
+                button.addEventListener('click', () => {
+                    document.getElementById('contact').scrollIntoView({ behavior: 'smooth' });
+                });
+            }
+        });
+
+        // Form Submission
+        const contactForm = document.getElementById('contactForm');
+        if (contactForm) {
+            contactForm.addEventListener('submit', (e) => {
+                e.preventDefault();
+                document.getElementById('confirmationModal').classList.remove('hidden');
+                contactForm.reset();
+            });
+        }
+
+        // Close Modal
+        document.getElementById('closeModal').addEventListener('click', () => {
+            document.getElementById('confirmationModal').classList.add('hidden');
+        });
+
+        // Smooth scrolling for anchor links
+        document.querySelectorAll('a[href^="#"]').forEach(anchor => {
+            anchor.addEventListener('click', function (e) {
+                e.preventDefault();
+                const targetId = this.getAttribute('href');
+                if (targetId === '#') return;
+                
+                const targetElement = document.querySelector(targetId);
+                if (targetElement) {
+                    // Close mobile menu if open
+                    mobileMenu.style.opacity = '0';
+                    setTimeout(() => {
+                        mobileMenu.classList.add('hidden');
+                    }, 300);
+                    
+                    // Scroll to target
+                    window.scrollTo({
+                        top: targetElement.offsetTop - 100,
+                        behavior: 'smooth'
+                    });
+                }
+            });
+        });
+    </script>
+</body>
+</html>
